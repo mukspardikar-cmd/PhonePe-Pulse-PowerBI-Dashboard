@@ -12,9 +12,9 @@ An interactive **Power BI geo-dashboard** that analyses PhonePe Pulse digital-pa
 |---|---|
 | `PhonePe_Pulse_Dashboard.pbix` | Power BI report (open in Power BI Desktop) |
 | `PhonePe_Pulse_Dashboard.pdf` | PDF export of all dashboard pages |
-| `phonepe-...zip` | Dataset: 6 pre-processed CSV files |
+| `data/` | Dataset: 6 pre-processed CSV files |
 
-### Dataset (6 CSV files)
+### Dataset (6 CSV files in `data/`)
 - `aggregated_transaction.csv`: state, year, quarter, transaction type, count, amount
 - `aggregated_user.csv`: state, year, quarter, mobile brand, user count, share
 - `map_transaction.csv`: district-level transaction count and amount
